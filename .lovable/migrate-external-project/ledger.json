@@ -1,0 +1,105 @@
+{
+  "source": "code-archive",
+  "artifact": "Protocolo_Bruce_Wayne_3.zip",
+  "app_name": "Protocolo Bruce Wayne",
+  "capabilities": [
+    {
+      "capability": "code",
+      "source": "Single-file HTML/CSS/JS Claude Artifact (index.html + thumb.png + embedded base64 logos)",
+      "outcome": "migrate",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "schema",
+      "source": "Claude Artifact db collection data/users/{id} (pages, regs, rots, notes, fins, convs, config)",
+      "outcome": "migrate",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "records",
+      "source": "Claude Artifact per-user database / browser localStorage (no record export attached in ZIP)",
+      "outcome": "migrate",
+      "status": "pending",
+      "next_action": "User can upload existing bruce-backup-*.json via Configurações > Dados e armazenamento or attach export in chat"
+    },
+    {
+      "capability": "auth_identities",
+      "source": "window.claude.use('user') (Claude session)",
+      "outcome": "migrate",
+      "status": "verified",
+      "next_action": "Existing users verify email and choose a new password or sign in with Google/Lovable"
+    },
+    {
+      "capability": "authorization",
+      "source": "Per-user isolated collection data/users/{id} and owner credit tier",
+      "outcome": "migrate",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "uploaded_file_bytes",
+      "source": "In-memory chat attachments (images, PDF, DOCX, XLSX, CSV, text)",
+      "outcome": "migrate",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "external_providers",
+      "source": "window.claude.use('sample') (Anthropic Claude), browser SpeechSynthesis/SpeechRecognition, window.claude.use('downloads')",
+      "outcome": "migrate",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "public_endpoints",
+      "source": "None detected",
+      "outcome": "not_applicable",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "callbacks",
+      "source": "None detected (Claude Artifact runtime only)",
+      "outcome": "not_applicable",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "webhooks",
+      "source": "None detected",
+      "outcome": "not_applicable",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "schedules",
+      "source": "Client-side 15s alarm interval (checkAlarms) and browser Notification API",
+      "outcome": "migrate",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "secrets",
+      "source": "No external API keys required (LOVABLE_API_KEY provisioned automatically)",
+      "outcome": "not_applicable",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "cutover",
+      "source": "Standalone Claude Artifact to Lovable hosted app",
+      "outcome": "migrate",
+      "status": "pending",
+      "next_action": "Publish app and optionally import prior JSON backup from Claude Artifact"
+    },
+    {
+      "capability": "verification",
+      "source": "End-to-end build, auth, Cloud CRUD, Bruce AI tool calling, and UI rendering",
+      "outcome": "migrate",
+      "status": "verified",
+      "next_action": "None"
+    }
+  ]
+}
